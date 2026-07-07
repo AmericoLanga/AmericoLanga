@@ -1,0 +1,19 @@
+# Olá, eu sou o Américo Langa! 👋
+
+Sou estudante de **Engenharia Informática e de Telecomunicações (LEIT)** no **ISUTC** e estou a construir a minha jornada no mundo do desenvolvimento de software e segurança.
+
+---
+
+### 🚀 Sobre Mim
+* 🎓 Atualmente focado em dominar os conceitos fundamentais de **Programação Orientada a Objetos (POO)** em Java.
+* 🛠️ Gosto de explorar infraestrutura, Linux (Ubuntu/Kali) e práticas de segurança digital.
+* 📈 Busco constantemente aplicar o conhecimento teórico da universidade em projetos práticos e laboratórios.
+
+### 🛠️ Tecnologias e Ferramentas
+* **Linguagens:** Java
+* **Ambientes e Sistemas:** Linux (Ubuntu, Kali), Git, GitHub, VS Code
+
+---
+
+### 📊 Meus Projetos Recentes
+* ☕ [curso-java-poo](https://github.com/AmericoLanga/curso-java-poo) - Implementações práticas de POO seguindo o Curso em Vídeo (Encapsulamento, Interfaces e Agregação).
