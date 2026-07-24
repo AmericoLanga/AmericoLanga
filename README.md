@@ -17,3 +17,6 @@ Sou estudante de **Engenharia Informática e de Telecomunicações (LEIT)** no *
 
 ### 📊 Meus Projetos Recentes
 * ☕ [curso-java-poo](https://github.com/AmericoLanga/curso-java-poo) - Implementações práticas de POO seguindo o Curso em Vídeo (Encapsulamento, Interfaces e Agregação).
+
+* - 🐳 **Docker Images & Containers** – CodeSignal  
+  [Verificar Certificado](https://codesignal.com/learn/certificates/cmrphct0100upjo04mptp7b3l/courses/629)
