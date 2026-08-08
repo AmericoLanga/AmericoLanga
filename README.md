@@ -23,3 +23,8 @@ Sou estudante de **Engenharia Informática e de Telecomunicações (LEIT)** no *
 
 * - 🐳 **Diving Deeper into Images & Containers** – CodeSignal  
 [Verificar Certificado](https://codesignal.com/learn/certificates/cmrphct0100upjo04mptp7b3l/courses/630)
+
+### 🏅 Conquistas & Prêmios
+- **1º Lugar em TICs (2023):** Premiado com Diploma de Mérito na 8ª edição das Jornadas Científicas da Escola Secundária da Machava-Sede pelo desenvolvimento de um projeto de Programação (Website).
+<img width="3024" height="4032" alt="32722c5c-0c3f-4a31-8cea-aa23f7a11755" src="https://github.com/user-attachments/assets/15bdc11d-7879-447b-bbfe-bbf520a778a5" />
+
